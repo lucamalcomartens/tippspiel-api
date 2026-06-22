@@ -1,0 +1,32 @@
+[
+  {
+    "match_id": "1001",
+    "home_team": "FC Bayern München",
+    "away_team": "Borussia Dortmund",
+    "bookmaker_odds": {
+      "1": 1.80,
+      "X": 4.00,
+      "2": 4.20
+    }
+  },
+  {
+    "match_id": "1002",
+    "home_team": "Real Madrid",
+    "away_team": "FC Barcelona",
+    "bookmaker_odds": {
+      "1": 2.10,
+      "X": 3.60,
+      "2": 3.10
+    }
+  },
+  {
+    "match_id": "1003",
+    "home_team": "Manchester City",
+    "away_team": "Liverpool FC",
+    "bookmaker_odds": {
+      "1": 2.00,
+      "X": 3.80,
+      "2": 3.40
+    }
+  }
+]
